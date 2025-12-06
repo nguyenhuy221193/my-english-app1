@@ -1,0 +1,7 @@
+{
+  "name": "Nguyen Huy English Class",
+  "description": "Interactive English learning application with real-time AI conversation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
